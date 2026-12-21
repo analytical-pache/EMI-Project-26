@@ -2,7 +2,7 @@
 
 An analysis of unassigned onsite interpreter bookings for a medical interpreting company, to decide where to hire next and which language to prioritize.
 
-**[Full report (PDF)](Report_Unassigned_Bookings_Evergreen.pdf)** | **[Key findings (slides)](EMI's Analysis.pdf)** | **[Tableau Public dashboard](https://public.tableau.com/app/profile/gloria.pacheco/viz/UnassignedBookings/Dashboard2)**
+**[Full report (PDF)](Report_Unassigned_Bookings_Evergreen.pdf)** | **[Key findings (slides)](EMI's_Analysis.pdf)** | **[Tableau Public dashboard](https://public.tableau.com/app/profile/gloria.pacheco/viz/UnassignedBookings/Dashboard2)**
 
 ## Key findings
 - Spanish is the biggest gap with 41% of the total unassigned booking hours.
